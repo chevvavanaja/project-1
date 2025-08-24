@@ -1,0 +1,709 @@
+/* ===== Global Styles ===== */ 
+body {
+  background: whitesmoke;
+  margin: 0;
+  font-family: serif, sans-serif;
+  color: #272C33;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* ==== College Logo Font ==== */
+.logo-text {
+  font-family: 'Times New Roman', Times, serif; /* 🔹 Changed font */
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #232327;
+  letter-spacing:0.25px;
+  text-transform: uppercase;
+}
+/*top navbar*/
+.top-navbar {
+  background: rgb(50, 50, 141);
+  color: white;
+  padding: 10px 30px;
+  font-size: 0.95em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.top-navbar a:hover {
+  text-decoration: underline;
+}
+
+
+/* ==== Main Navbar ==== */
+header {
+  background-color: #fcfbfc;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  height: 120px;
+  margin-right: 20px;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+header nav a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a.active {
+  text-decoration: underline;
+}
+
+header nav a:hover {
+  color: #ff00f2;
+}
+
+/* ==== Links Navbar ==== */
+.links-navbar {
+  background-color: #1c1a8b;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  width: 100%;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 1.08em;
+}
+
+.links-navbar .links-nav-content a {
+  color: rgb(238, 238, 238);
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 20px;
+  padding: 8px 24px;
+  border-radius: 5px;
+  display: inline-block;
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+
+.links-navbar .links-nav-content a:hover,
+.links-navbar .links-nav-content a:focus {
+  background-color: #fbf7f5;
+  color: #b85042;
+}
+
+/* ==== Hero Section - Updated ==== */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-image-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* darker overlay */
+  z-index: 1;
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+/* ==== Buttons ==== */
+.btn {
+  padding: 10px 25px;
+  background: #3e0080;
+  color: #f4eeee;
+  border-radius: 5px;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #ffcc00;
+  color: #3e0080;
+}
+
+.btn.outline {
+  background: none;
+  border: 2px solid #fbf7f7;
+}
+
+.btn.outline:hover {
+  background: #fff;
+  color: #3e0080;
+}
+
+/* ==== Highlights ==== */
+
+
+/* ==== Split Section ==== */
+
+
+
+/* ==== Career-Ready Programs with Icons ==== */
+.programs {
+  text-align: center;
+  margin: 80px auto;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #2c046d;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  color: #444;
+}
+
+.program-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.program-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  padding: 25px 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.program-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.program-icon {
+  font-size: 2.5rem;
+  color: #3e0080;
+  margin-bottom: 10px;
+}
+
+.program-card h3 {
+  color: #3e0080;
+  margin: 10px 0;
+  font-size: 1.3rem;
+}
+
+.program-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.program-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.program-cta {
+  margin-top: 40px;
+}
+
+
+
+
+
+
+/* Campus Life Section */
+.campus-life {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.campus-text {
+  padding: 20px;
+}
+
+.campus-text .subtitle {
+  font-size: 0.9rem;
+  color: #555;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.campus-text h2 {
+  font-size: 2rem;
+  color: #0d1b2a;
+  margin-bottom: 15px;
+}
+
+.campus-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.campus-image img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+}
+
+
+
+/*slide image side content*/
+
+/* Background and overlay for Campus Life Section */
+.campus-life {
+    position: relative;
+    background-image: url("campus1.jpg"); /* Replace with your background image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px 30px;
+    border-radius: 12px;
+    color:gray;
+    text-align:left;
+    max-width: 10500px;
+    margin: 40px auto;
+ 
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Dark overlay for contrast */
+.campus-life::before {
+    content: "";
+    position: absolute;
+    top: 40px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    
+    pointer-events: none;
+    z-index: 0;
+    border-radius: 12px;
+}
+
+/* Text container inside background */
+.campus-life > .campus-text {
+    position: relative;
+    z-index: 1;
+    max-width: 450px;
+}
+
+/* Label styling */
+.campus-life-label {
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 3px;
+    color: #f9b700; /* golden yellow */
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+/* Main heading */
+.campus-heading {
+    font-size: 2.8rem;
+    font-weight: 900;
+    margin: 0 0 16px 0;
+    color:gray;
+    line-height: 1.1;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* Description paragraph */
+.campus-description {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: rgb(62, 60, 60);
+    
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .campus-life {
+        padding: 40px 20px;
+        max-width: 90%;
+        text-align: center;
+    }
+    .campus-life > .campus-text {
+        max-width: 100%;
+    }
+    .campus-heading {
+        font-size: 2.2rem;
+    }
+    .campus-description {
+        font-size: 1rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==== Gallery / Carousel ==== */
+
+.container.gallery {
+  max-width: 800px;
+  margin: 2px auto;
+  font-family: Arial, sans-serif;
+}
+
+.container.gallery h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+/* Hide all radio inputs */
+.carousel input[type="radio"] {
+  display: none;
+}
+
+/* Carousel track and images */
+.carousel-track {
+  display: flex;
+  width: 500%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel-track img {
+  width: 20%;
+  height: 500px;
+
+  flex-shrink: 0;
+  object-fit: cover;
+  user-select: none;
+}
+
+/* Move track based on checked slide */
+#slide1:checked ~ .carousel-track { transform: translateX(0%); }
+#slide2:checked ~ .carousel-track { transform: translateX(-20%); }
+#slide3:checked ~ .carousel-track { transform: translateX(-40%); }
+#slide4:checked ~ .carousel-track { transform: translateX(-60%); }
+#slide5:checked ~ .carousel-track { transform: translateX(-80%); }
+
+/* Navigation container with two arrows */
+.carousel-nav {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  padding: 0 15px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  pointer-events: none;
+  user-select: none;
+  z-index: 10;
+}
+
+/* Both arrows are always visible */
+.carousel-nav label {
+  pointer-events: auto;
+  cursor: pointer;
+  font-size: 2.5rem;
+  color: #fff;
+  background-color: rgba(0,0,0,0.3);
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for arrows */
+.carousel-nav label:hover {
+  background-color: rgba(0,0,0,0.6);
+}
+
+/* Left arrow styles */
+.carousel-nav label.prev {
+  font-weight: bold;
+  line-height: 0;
+}
+
+/* Right arrow styles */
+.carousel-nav label.next {
+  font-weight: bold;
+  line-height: 0;
+}
+
+/* Show only the prev/next label for the current slide */
+/* Use opacity or display to differentiate */
+.carousel-nav label {
+  opacity: 1;
+}
+
+/* Hide all labels initially */
+.carousel-nav label.prev,
+.carousel-nav label.next {
+  display: none;
+}
+
+/* Show prev/next for slide 1 */
+#slide1:checked ~ .carousel-nav label.prev[for="slide5"],
+#slide1:checked ~ .carousel-nav label.next[for="slide2"] {
+  display: flex;
+}
+
+/* Show prev/next for slide 2 */
+#slide2:checked ~ .carousel-nav label.prev[for="slide1"],
+#slide2:checked ~ .carousel-nav label.next[for="slide3"] {
+  display: flex;
+}
+
+/* Show prev/next for slide 3 */
+#slide3:checked ~ .carousel-nav label.prev[for="slide2"],
+#slide3:checked ~ .carousel-nav label.next[for="slide4"] {
+  display: flex;
+}
+
+/* Show prev/next for slide 4 */
+#slide4:checked ~ .carousel-nav label.prev[for="slide3"],
+#slide4:checked ~ .carousel-nav label.next[for="slide5"] {
+  display: flex;
+}
+
+/* Show prev/next for slide 5 */
+#slide5:checked ~ .carousel-nav label.prev[for="slide4"],
+#slide5:checked ~ .carousel-nav label.next[for="slide1"] {
+  display: flex;
+}
+
+/* ==== Video Feature ==== */
+.video-feature {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 60px 0;
+}
+
+.video-frame,
+.video-copy {
+  flex: 1;
+  padding: 20px;
+}
+
+.video-frame video {
+  width: 100%;
+  border-radius: 10px;
+}
+
+
+
+
+/* ==== Footer Styles ==== */
+.site-footer {
+  background-color: #1d013d;   /* dark background */
+  color: #fff;
+  padding: 50px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Footer Grid */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Footer Columns */
+.footer-col h4 {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ffcc00; /* highlight */
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.footer-col ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #ffcc00;
+}
+
+/* College Info Column */
+.college-info img.footer-logo {
+  max-width: 120px;
+  margin-bottom: 15px;
+}
+
+.college-info ul li {
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+
+
+/* Bottom Bar */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin-top: 20px;
+  padding-top: 15px;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+
+
+
+
+
+
+
+
+/* ==== Responsive Styles ==== */
+@media (max-width: 768px) {
+  .split,
+  .video-feature {
+    flex-direction: column;
+  }
+
+  .site-nav {
+    display: none;
+    flex-direction: column;
+    background: #44028a;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+    padding: 10px;
+  }
+
+  .site-nav a {
+    margin: 10px 0;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+}
+
+

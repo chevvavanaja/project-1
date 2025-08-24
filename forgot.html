@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Forgot Password - KGR Junior College</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f5f8;
+      color: #272C33;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .forgot-container {
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+      width: 320px;
+      text-align: center;
+    }
+    input[type="tel"], input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #1c1a8b;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+    button:hover {
+      background-color: #b85042;
+    }
+    #verify-section {
+      margin-top: 15px;
+    }
+    #accessDenied {
+      color: red;
+      font-size: 1.2em;
+      font-weight: bold;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="forgot-container" id="forgotForm">
+    <h2>Reset Password</h2>
+    <form id="resetForm">
+      <label for="phone">Enter your registered mobile number</label>
+      <input type="tel" id="phone" placeholder="+91xxxxxxxxxx" required />
+
+      <button type="button" onclick="sendCode()">Send Code</button>
+    </form>
+
+    <div id="verify-section" style="display: none;">
+      <label for="smsCode">Enter verification code</label>
+      <input type="text" id="smsCode" placeholder="Enter 6-digit code" />
+
+      <button type="button" onclick="verifyCode()">Verify & Reset</button>
+    </div>
+  </div>
+
+  <div id="accessDenied">Access Denied. Admins only.</div>
+
+  <script>
+    // Minimal admin check using localStorage flag
+    const isAdmin = localStorage.getItem('isAdminLoggedIn');
+
+    if (!isAdmin) {
+      document.getElementById('forgotForm').style.display = 'none';
+      document.getElementById('accessDenied').style.display = 'block';
+    }
+
+    function sendCode() {
+      const phone = document.getElementById('phone').value;
+      if (!phone) {
+        alert("Please enter your phone number.");
+        return;
+      }
+      alert("A verification code has been sent to " + phone);
+      document.getElementById('verify-section').style.display = 'block';
+    }
+
+    function verifyCode() {
+      const code = document.getElementById('smsCode').value;
+      if (code === "123456") {
+        alert("Code verified. Redirecting to password reset...");
+        // In actual use, redirect to reset password page or show reset form
+        window.location.href = "reset-password.html";
+      } else {
+        alert("Invalid code. Please try again.");
+      }
+    }
+  </script>
+</body>
+</html>
